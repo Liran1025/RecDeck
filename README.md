@@ -1,0 +1,50 @@
+# RecDeck
+
+A small, free screen recorder for Windows. Press a shortcut, record your whole screen, get an MP4.
+
+### [⬇ Download RecDeck.exe](https://github.com/Liran1025/RecDeck/releases/latest/download/RecDeck.exe)
+
+Or click `RecDeck.exe` in the file list above, then the download button.
+
+![The RecDeck window with a list of recordings](screenshots/main.png)
+
+## What it does
+
+- **Records the full screen** to MP4, with the computer's sound, your microphone and the mouse pointer. Each one can be switched off.
+- **Replay.** Turn it on and RecDeck quietly keeps the last 30 seconds to 30 minutes. Something great just happened? Press **Save Replay** and you have it as a video.
+- **A panel at the side of the screen** to start a recording or save a Replay, also on top of a game.
+- **Keyboard shortcuts** that work everywhere in Windows, and that you can change.
+- **Up to 60 frames a second**, four quality levels.
+- English and Hebrew.
+
+<img src="screenshots/panel.png" alt="The recording panel" width="250">
+
+## Download and install
+
+1. Download **[RecDeck.exe](https://github.com/Liran1025/RecDeck/releases/latest/download/RecDeck.exe)**.
+2. Open it. Windows may say *"Windows protected your PC"*, because RecDeck is not signed by a company. Click **More info**, then **Run anyway**.
+3. Click **Install**. RecDeck now sits next to the clock and starts with Windows.
+
+Needs Windows 10 or 11. Nothing else to install.
+
+## Using it
+
+| Shortcut | What it does |
+|---|---|
+| `Ctrl` + `Alt` + `R` | Opens the recording panel |
+| `Ctrl` + `Alt` + `F` | Starts recording right away (press again to stop) |
+| `Ctrl` + `Alt` + `O` | Opens RecDeck |
+
+All of them can be changed under **Keyboard shortcuts**. Recordings are saved in your Videos folder, or wherever you choose under **Settings**.
+
+## Updates
+
+RecDeck checks this page for a newer version by itself and offers to install it. Each download is checked against the published file's fingerprint (SHA-256) before it is installed.
+
+## Removing it
+
+**Settings → Remove RecDeck**, or from Windows' list of installed apps. Your recordings stay.
+
+## Privacy
+
+RecDeck records only when you start a recording or turn Replay on, and everything stays on your computer. The only thing it does online is look here for a new version.
