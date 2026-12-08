@@ -12,10 +12,13 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 
 - **Records the full screen** to MP4, with the computer's sound, your microphone and the mouse pointer. Each one can be switched off.
 - **Replay.** Turn it on and RecDeck quietly keeps the last 30 seconds to 30 minutes. Something great just happened? Press **Save Replay** and you have it as a video.
+- **Watch and cut inside RecDeck.** Click a recording to play it, drag the two ends to cut it, and go full screen. The computer's sound and your microphone are kept on separate tracks, so each has its own volume, its own mute and its own two ends: cut or silence one without touching the other or the video. Saving is exact to the frame and does not lower the picture quality.
 - **A panel at the side of the screen** to start a recording or save a Replay, also on top of a game.
 - **Keyboard shortcuts** that work everywhere in Windows, and that you can change.
 - **Up to 60 frames a second**, four quality levels.
 - English and Hebrew.
+
+![The player: a strip for the video and one for each sound, each with its own two ends](screenshots/player.png)
 
 <img src="screenshots/panel.png" alt="The recording panel" width="250">
 
@@ -34,6 +37,8 @@ Needs Windows 10 or 11. Nothing else to install.
 | `Ctrl` + `Alt` + `R` | Opens the recording panel |
 | `Ctrl` + `Alt` + `F` | Starts recording right away (press again to stop) |
 | `Ctrl` + `Alt` + `O` | Opens RecDeck |
+
+In the player: `Space` plays and pauses, `←` `→` jump five seconds, `F` is full screen, `M` mutes.
 
 All of them can be changed under **Keyboard shortcuts**. Recordings are saved in your Videos folder, or wherever you choose under **Settings**.
 
