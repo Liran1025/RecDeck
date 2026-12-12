@@ -16,14 +16,14 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 - **Small copy for sending.** One click makes a copy under 10 MB, ready to paste into Discord or WhatsApp.
 - **Rename** a recording from the list (right-click or F2) or by clicking its name in the player.
 - **Settings** in four short groups: choose the screen to record and the microphone, and see about how big a minute of video will be.
-- **A panel at the side of the screen** to start a recording or save a Replay, also on top of a game.
+- **A small panel in the corner** to start a recording or save a Replay, also on top of a game.
 - **Keyboard shortcuts** that work everywhere in Windows, and that you can change.
 - **15, 30 or 60 frames a second** (a full 1080p screen usually comes out at about 50), four quality levels.
 - English and Hebrew.
 
 ![The player: a strip for the video and one for each sound, each with its own two ends](screenshots/player.png)
 
-<img src="screenshots/panel.png" alt="The recording panel" width="250">
+<img src="screenshots/panel.png" alt="The recording panel" width="290">
 
 ## Download and install
 
