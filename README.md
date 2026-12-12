@@ -14,7 +14,10 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 - **Replay.** Turn it on and RecDeck quietly keeps the last 30 seconds to 30 minutes. Something great just happened? Press **Save Replay** and you have it as a video.
 - **Watch and cut inside RecDeck.** Click a recording to play it, drag the two ends to cut it, and go full screen. The computer's sound and your microphone are kept on separate tracks, so each has its own volume, its own mute and its own two ends: cut or silence one without touching the other or the video. Saving makes a new video beside the original (or replaces it, if you choose), exact to the frame and without lowering the picture quality.
 - **Small copy for sending.** One click makes a copy under 10 MB, ready to paste into Discord or WhatsApp.
+- **Sorted by game.** Each recording is saved in a folder named after the game or program you were in, and the recordings list has a button for each game, plus **Favorites** (a star on the card).
+- **Instant Replay saving.** "Saved" shows the moment you press it, and you can press again right away: each press is a clip of its own.
 - **Rename** a recording from the list (right-click or F2) or by clicking its name in the player.
+- **Delete** a recording from the list or straight from the player (it goes to the Recycle Bin).
 - **Settings** in four short groups: choose the screen to record and the microphone, and see about how big a minute of video will be.
 - **A small panel in the corner** to start a recording or save a Replay, also on top of a game.
 - **Keyboard shortcuts** that work everywhere in Windows, and that you can change.
