@@ -12,10 +12,13 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 
 - **Records the full screen** to MP4, with the computer's sound, your microphone and the mouse pointer. Each one can be switched off.
 - **Replay.** Turn it on and RecDeck quietly keeps the last 30 seconds to 30 minutes. Something great just happened? Press **Save Replay** and you have it as a video.
-- **Watch and cut inside RecDeck.** Click a recording to play it, drag the two ends to cut it, and go full screen. The computer's sound and your microphone are kept on separate tracks, so each has its own volume, its own mute and its own two ends: cut or silence one without touching the other or the video. Saving is exact to the frame and does not lower the picture quality.
+- **Watch and cut inside RecDeck.** Click a recording to play it, drag the two ends to cut it, and go full screen. The computer's sound and your microphone are kept on separate tracks, so each has its own volume, its own mute and its own two ends: cut or silence one without touching the other or the video. Saving makes a new video beside the original (or replaces it, if you choose), exact to the frame and without lowering the picture quality.
+- **Small copy for sending.** One click makes a copy under 10 MB, ready to paste into Discord or WhatsApp.
+- **Rename** a recording from the list (right-click or F2) or by clicking its name in the player.
+- **Settings** in four short groups: choose the screen to record and the microphone, and see about how big a minute of video will be.
 - **A panel at the side of the screen** to start a recording or save a Replay, also on top of a game.
 - **Keyboard shortcuts** that work everywhere in Windows, and that you can change.
-- **Up to 60 frames a second**, four quality levels.
+- **15, 30 or 60 frames a second** (a full 1080p screen usually comes out at about 50), four quality levels.
 - English and Hebrew.
 
 ![The player: a strip for the video and one for each sound, each with its own two ends](screenshots/player.png)
