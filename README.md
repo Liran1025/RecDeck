@@ -17,11 +17,12 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 - **Sorted by game.** Each recording is saved in a folder named after the game or program you were in, and the recordings list has a button for each game, plus **Favorites** (a star on the card).
 - **Instant Replay saving.** "Saved" opens in the top right corner the moment you press it, and you can press again right away: each press is a clip of its own. A thin green bar shows the file being written; if it is still being written when the message closes, a small ring around the Replay dot shows it instead.
 - **Rename** a recording from the list (right-click or F2) or by clicking its name in the player.
+- **Move to folder…** from the right-click menu: move a clip to another game's folder or to a new one. Its star comes along.
 - **Delete** a recording from the list or straight from the player (it goes to the Recycle Bin).
-- **Settings** in four short groups: choose the screen to record and the microphone, and see about how big a minute of video will be.
+- **Settings** in four short groups: choose the folder, the microphone and the quality, and see about how big a minute of video will be.
 - **A small panel in the corner** to start a recording or save a Replay, also on top of a game.
 - **Keyboard shortcuts** that work everywhere in Windows, and that you can change.
-- **15, 30 or 60 frames a second** (a full 1080p screen usually comes out at about 50), four quality levels.
+- **15, 30, 60, 120 or 144 frames a second**, four quality levels. The screen is taken on the graphics card, so 60 really comes out as 60.
 - English and Hebrew.
 
 ![The player: a strip for the video and one for each sound, each with its own two ends](screenshots/player.png)
