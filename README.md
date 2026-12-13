@@ -22,7 +22,7 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 - **Settings** in four short groups: choose the folder, the microphone and the quality, and see about how big a minute of video will be.
 - **A small panel in the corner** to start a recording or save a Replay, also on top of a game.
 - **Keyboard shortcuts** that work everywhere in Windows, and that you can change.
-- **15, 30, 60, 120 or 144 frames a second**, four quality levels. The screen is taken on the graphics card, so 60 really comes out as 60.
+- **60, 120 or 144 frames a second, plus 72 on a 144 Hz screen**, four quality levels. The rates that fit your screen are marked; each picture is taken in step with the screen's refreshes, so motion is smooth. The screen is taken on the graphics card, so 60 really comes out as 60.
 - English and Hebrew.
 
 ![The player: a strip for the video and one for each sound, each with its own two ends](screenshots/player.png)
