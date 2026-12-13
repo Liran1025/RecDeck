@@ -21,6 +21,7 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 - **Delete** a recording from the list (right-click or the Delete key) or from the player. It goes to the Recycle Bin, and "Undo" brings it back.
 - **Drag a clip out** of the list straight into Discord, WhatsApp or a folder.
 - **Settings** in four short groups: choose the folder, the microphone and the quality, and see about how big a minute of video will be.
+- **Stays out of your game.** While a game is full screen, RecDeck draws nothing on top of it, and a saved Replay is just a short sound.
 - **A small panel in the corner** to start a recording or save a Replay, also on top of a game.
 - **Keyboard shortcuts** that work everywhere in Windows, and that you can change.
 - **60, 120 or 144 frames a second, plus 72 on a 144 Hz screen**, four quality levels. The rates that fit your screen are marked; each picture is taken in step with the screen's refreshes, so motion is smooth. The screen is taken on the graphics card, so 60 really comes out as 60.
