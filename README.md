@@ -18,7 +18,8 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 - **Instant Replay saving.** "Saved" opens in the top right corner the moment you press it, and you can press again right away: each press is a clip of its own. A thin green bar shows the file being written; if it is still being written when the message closes, a small ring around the Replay dot shows it instead.
 - **Rename** a recording from the list (right-click or F2) or by clicking its name in the player.
 - **Move to folder…** from the right-click menu: move a clip to another game's folder or to a new one. Its star comes along.
-- **Delete** a recording from the list or straight from the player (it goes to the Recycle Bin).
+- **Delete** a recording from the list (right-click or the Delete key) or from the player. It goes to the Recycle Bin, and "Undo" brings it back.
+- **Drag a clip out** of the list straight into Discord, WhatsApp or a folder.
 - **Settings** in four short groups: choose the folder, the microphone and the quality, and see about how big a minute of video will be.
 - **A small panel in the corner** to start a recording or save a Replay, also on top of a game.
 - **Keyboard shortcuts** that work everywhere in Windows, and that you can change.
