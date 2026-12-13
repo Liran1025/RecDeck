@@ -13,7 +13,7 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 - **Records the full screen** to MP4, with the computer's sound, your microphone and the mouse pointer. Each one can be switched off.
 - **Replay.** Turn it on and RecDeck quietly keeps the last 30 seconds to 30 minutes. Something great just happened? Press **Save Replay** and you have it as a video.
 - **Watch and cut inside RecDeck.** Click a recording to play it, drag the two ends to cut it, and go full screen. The computer's sound and your microphone are kept on separate tracks, so each has its own volume, its own mute and its own two ends: cut or silence one without touching the other or the video. Saving makes a new video beside the original (or replaces it, if you choose), exact to the frame and without lowering the picture quality.
-- **Small copy for sending.** One click makes a copy under 10 MB, ready to paste into Discord or WhatsApp.
+- **Small copy for sending.** One click makes a copy under 20 MB, ready to paste into Discord or WhatsApp.
 - **Sorted by game.** Each recording is saved in a folder named after the game or program you were in, and the recordings list has a button for each game, plus **Favorites** (a star on the card).
 - **Instant Replay saving.** "Saved" opens in the top right corner the moment you press it, and you can press again right away: each press is a clip of its own. A thin green bar shows the file being written; if it is still being written when the message closes, a small ring around the Replay dot shows it instead.
 - **Rename** a recording from the list (right-click or F2) or by clicking its name in the player.
@@ -51,7 +51,7 @@ All of them can be changed under **Keyboard shortcuts**. Recordings are saved in
 
 ## Updates
 
-RecDeck checks this page for a newer version by itself. When there is one, opening RecDeck shows the update first: one click installs it and RecDeck starts again. Recording, Replay and the shortcuts keep working in the background until then, and if Replay is on you can save a clip before updating. Each download is checked against the published file's fingerprint (SHA-256) before it is installed.
+RecDeck updates itself. When a newer version is published here it is downloaded quietly and installed at a moment you won't notice: never while you record, save a clip or have a game or a film full screen, only after the computer has been left alone for a few minutes. RecDeck comes back the way it was and shows what's new, and what Replay was keeping carries on in the new version. Automatic updates can be turned off in Settings; then RecDeck tells you when there is a new version and one click installs it. Each download is checked against the published file's fingerprint (SHA-256) before it is installed.
 
 ## Removing it
 
