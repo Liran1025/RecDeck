@@ -13,7 +13,7 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 - **Records the full screen** to MP4, with the computer's sound, your microphone and the mouse pointer. Each one can be switched off.
 - **Replay.** Turn it on and RecDeck quietly keeps the last 30 seconds to 30 minutes. Something great just happened? Press **Save Replay** and you have it as a video.
 - **Watch and cut inside RecDeck.** Click a recording to play it, drag the two ends to cut it, and go full screen. The computer's sound and your microphone are kept on separate tracks, so each has its own volume, its own mute and its own two ends: cut or silence one without touching the other or the video. Saving makes a new video beside the original (or replaces it, if you choose), exact to the frame and without lowering the picture quality.
-- **Small copy for sending.** One click makes a copy under 20 MB, ready to paste into Discord or WhatsApp.
+- **Copy to share.** One click makes a light copy under 20 MB, ready to paste into Discord, WhatsApp or anywhere else. A line at the top shows how far it has come.
 - **Sorted by game.** Each recording is saved in a folder named after the game or program you were in, and the recordings list has a button for each game, plus **Favorites** (a star on the card).
 - **Instant Replay saving.** "Saved" opens in the top right corner the moment you press it, and you can press again right away: each press is a clip of its own. A thin green bar shows the file being written; if it is still being written when the message closes, a small ring around the Replay dot shows it instead.
 - **Rename** a recording from the list (right-click or F2) or by clicking its name in the player.
