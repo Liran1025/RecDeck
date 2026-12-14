@@ -53,7 +53,7 @@ All of them can be changed under **Keyboard shortcuts**. Recordings are saved in
 
 ## Updates
 
-RecDeck updates itself. When a newer version is published here it is downloaded quietly and installed at a moment you won't notice: never while you record, save a clip or have a game or a film full screen, only after the computer has been left alone for a few minutes. RecDeck comes back the way it was and shows what's new, and what Replay was keeping carries on in the new version. Automatic updates can be turned off in Settings; then RecDeck tells you when there is a new version and one click installs it. Each download is checked against the published file's fingerprint (SHA-256) before it is installed.
+RecDeck updates itself. When a newer version is published here it is downloaded quietly and installed right away, in a few seconds: never while you play a game, record or save a clip. RecDeck comes back the way it was, and what Replay was keeping carries on in the new version. **What's new** in Settings lists what each version brought. Automatic updates can be turned off in Settings; then RecDeck tells you when there is a new version and one click installs it. Each download is checked against the published file's fingerprint (SHA-256) before it is installed.
 
 ## Removing it
 
