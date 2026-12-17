@@ -12,9 +12,9 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 
 - **Records the full screen** to MP4, with the computer's sound and the mouse pointer, and your microphone if you switch it on.
 - **Replay.** Turn it on and RecDeck quietly keeps the last 30 seconds to 30 minutes. Something great just happened? Press **Save Replay** and you have it as a video. It can also run only while a game is open.
-- **Cut inside RecDeck.** A new clip opens on one large time line: the pictures, and right under them each sound in its own colour. Pull the two ends to cut. Each sound has its own two ends, its own mute and its own volume (pull its wave up or down), so you can cut or silence one without touching the other or the video. Saving makes a new video beside the original (or replaces it, if you choose), exact to the frame and without lowering the picture quality.
+- **Cut inside RecDeck.** A new clip opens on one large time line: the pictures, and right under them each sound in its own colour. Pull the two ends to cut. Each sound has its own two ends, its own mute and its own volume (a knob beside it, or the mouse wheel over its row), so you can cut or silence one without touching the other or the video. Saving makes a new video beside the original (or replaces it, if you choose), exact to the frame and without lowering the picture quality.
 - **Watch.** A clip you already cut opens large, with one line of buttons. **Edit** brings the time line back.
-- **Game, Discord and music apart.** In clips that have them, the computer's sound opens into the game, Discord and Spotify, each with its own volume. Needs Windows 10 version 2004 or newer.
+- **Game, Discord and music apart.** In clips that have them, the game, Discord and Spotify each have a row and a volume of their own. Needs Windows 10 version 2004 or newer.
 - **More editing** when you want it: slow motion, zoom, and text anywhere on the picture.
 - **Copy a picture** from a clip straight to the clipboard, and step through it picture by picture.
 - **Copy to share.** One click makes a light copy under 20 MB, ready to paste into Discord, WhatsApp or anywhere else. A line at the top shows how far it has come.
