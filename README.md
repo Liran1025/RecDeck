@@ -24,6 +24,8 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 - **Move to folder…** from the right-click menu: move a clip to another game's folder or to a new one. Its star comes along.
 - **Delete** a recording from the list (right-click or the Delete key) or from the player. It goes to the Recycle Bin, and "Undo" brings it back.
 - **Drag a clip out** of the list straight into Discord, WhatsApp or a folder.
+- **A clip plays when the mouse rests on it** in the recordings list, without sound. A click opens the player as before. It can be turned off in Settings.
+- **Select several clips** with the **Select** button (or Ctrl and Shift): copy, move, favourite or delete them all at once, with one Undo.
 - **Settings** with a search: choose the folder, the microphone and the quality, and see about how big a minute of video will be. If something goes wrong, **Report a problem** there makes a text you can copy and send.
 - **Stays out of your game.** While a game is full screen, RecDeck draws nothing on top of it except the short "saved" card when you save a Replay.
 - **A small panel in the corner** to start a recording or save a Replay, also on top of a game. Choose its shape in Settings: bar, card or fan.
