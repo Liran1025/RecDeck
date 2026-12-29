@@ -25,13 +25,13 @@ Or click `RecDeck.exe` in the file list above, then the download button.
 - **Copy a picture** from a clip straight to the clipboard, and step through it picture by picture.
 - **Copy to share.** One click makes a light copy under 20 MB, ready to paste into Discord, WhatsApp or anywhere else. A line at the top shows how far it has come.
 - **Sorted by game.** Each recording is saved in a folder named after the game or program you were in, and the recordings list has a button for each game, plus **Favorites** (a star on the card). Sort it by newest, oldest, longest, shortest, largest or smallest.
-- **Instant Replay saving.** "Saved" opens in the top right corner the moment you press it, and you can press again right away: each press is a clip of its own, and it does not repeat what the one before already has. A thin green bar shows the file being written; if it is still being written when the message closes, a small ring around the Replay dot shows it instead.
+- **Instant Replay saving.** "Saved" opens in the top right corner the moment you press it, and you can press again right away: each press is a clip of its own. It starts about 30 seconds before the previous one ended, so nothing between them is lost. A thin green bar shows the file being written; if it is still being written when the message closes, a small ring around the Replay dot shows it instead.
 - **Rename** a recording from the list (right-click or F2) or by clicking its name in the player.
 - **Move to folder…** from the right-click menu: move a clip to another game's folder or to a new one. Its star comes along.
 - **Delete** a recording from the list (right-click or the Delete key) or from the player. It goes to the Recycle Bin, and "Undo" brings it back.
 - **Drag a clip out** of the list straight into Discord, WhatsApp or a folder.
 - **A clip plays when the mouse rests on it** in the recordings list, without sound. A click opens the player as before. It can be turned off in Settings.
-- **Select several clips** with the **Select** button (or Ctrl and Shift): copy, move, favourite or delete them all at once, with one Undo.
+- **Select several clips** with the **Select** button (or Ctrl and Shift): copy, move, favourite or delete them all at once. A move or a delete can be undone in one click.
 - **Settings** with a search: choose the folder, the microphone and the quality, and see about how big a minute of video will be. If something goes wrong, **Report a problem** there makes a text you can copy and send.
 - **Stays out of your game.** While a game is full screen, RecDeck draws over it only the small Replay dot (you can turn it off), the short "saved" card when you save a Replay, the panel when you open it, and a short message when something is wrong, such as a full disk.
 - **A small panel in the corner** to start a recording or save a Replay, also on top of a game. Choose its shape in Settings: bar, card or fan.
